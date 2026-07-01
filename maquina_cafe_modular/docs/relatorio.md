@@ -1,7 +1,9 @@
 # Relatório Técnico — Máquina de Café Inteligente
 
 **Disciplina:** TI0158 - SISTEMAS ELETRÔNICOS DIGITAIS RECONFIGURÁVEIS (2026.1 - T01)
+
 **Projeto Final — Projeto 1:** Máquina de Café Inteligente
+
 **Ferramenta:** Cadence Xcelium (`xrun`) — verificação funcional RTL
 
 > **Escopo:** este relatório cobre apenas a trilha **Xcelium** (RTL +
